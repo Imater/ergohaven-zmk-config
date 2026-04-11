@@ -140,23 +140,7 @@
         pass_uiop: pass_uiop {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings =
-                <&to_en>,
-                <&kp U>,
-                <&kp U>,
-                <&kp LS(S)>,
-                <&kp N4>,
-                <&kp F>,
-                <&kp O>,
-                <&kp O>,
-                <&kp S>,
-                <&kp UNDER>,
-                <&kp LS(V)>,
-                <&kp LS(E)>,
-                <&kp R>,
-                <&kp G>,
-                <&kp S>,
-                <&kp N1>;
+            bindings = <&to_en &kp U &kp U &kp LS(S) &kp N4 &kp F &kp O &kp O &kp S &kp UNDER &kp LS(V) &kp LS(E) &kp R &kp G &kp S &kp N1>;
             label = "PASS_UIOP";
             wait-ms = <0>;
             tap-ms = <30>;
@@ -168,11 +152,11 @@
 
         en {
             bindings = <
-&kp PIPE           &kp EXCL                        &kp AT_SIGN                  &kp HASH                      &kp DLLR                 &kp PRCNT                                  &kp CARET           &kp AMPS                   &kp STAR                         &kp LPAR                   &kp RPAR                          &kp MINUS
-&kp FSLH           &kp Q                           &kp W                        &kp E                         &kp R                    &kp T                                      &kp Y               &kp U                      &kp I                            &kp O                      &kp P                             &kp BSLH
-&kp DOUBLE_QUOTES  &hml LEFT_SHIFT A               &hml LCTRL S                 &hml LEFT_ALT D               &hml LCMD F              &kp G                                      &kp H               &hmr RCMD J                &hmr RIGHT_ALT K                 &hmr RCTRL L               &hmr RIGHT_SHIFT SEMI             &kp SQT
-&kp GRAVE          &kp Z                           &kp X                        &kp C                         &kp V                    &kp B               &kp PLUS    &kp MINUS  &kp N               &kp M                      &kp COMMA                         &kp DOT                           &kp COMMA                         &kp DOT
-                                                   &kp LEFT_BRACE               &kp RIGHT_BRACE               &kp TAB                  &mo 2               &kp BSPC    &kp SPACE  &mo 3               &kp ENTER                  &kp LEFT_BRACKET                  &kp RIGHT_BRACKET
+&kp PIPE           &kp EXCL           &kp AT_SIGN     &kp HASH         &kp DLLR     &kp PRCNT                         &kp CARET  &kp AMPS     &kp STAR          &kp LPAR           &kp RPAR               &kp MINUS
+&kp FSLH           &kp Q              &kp W           &kp E            &kp R        &kp T                             &kp Y      &kp U        &kp I             &kp O              &kp P                  &kp BSLH
+&kp DOUBLE_QUOTES  &hml LEFT_SHIFT A  &hml LCTRL S    &hml LEFT_ALT D  &hml LCMD F  &kp G                             &kp H      &hmr RCMD J  &hmr RIGHT_ALT K  &hmr RCTRL L       &hmr RIGHT_SHIFT SEMI  &kp SQT
+&kp GRAVE          &kp Z              &kp X           &kp C            &kp V        &kp B      &kp PLUS    &kp MINUS  &kp N      &kp M        &kp LESS_THAN     &kp GREATER_THAN   &kp COMMA              &kp DOT
+                                      &kp LEFT_BRACE  &kp RIGHT_BRACE  &kp TAB      &mo 2      &kp BSPC    &kp SPACE  &mo 3      &kp ENTER    &kp LEFT_BRACKET  &kp RIGHT_BRACKET
             >;
 
             display-name = "Base";
