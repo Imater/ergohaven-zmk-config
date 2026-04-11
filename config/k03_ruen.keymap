@@ -125,11 +125,11 @@
 
         en {
             bindings = <
-&kp GRAVE  &kp N1             &kp N2        &kp N3           &kp N4       &kp N5                         &kp N6  &kp N7       &kp N8            &kp N9        &kp N0                 &kp BSPC
-&kp ESC    &kp Q              &kp W         &kp E            &kp R        &kp T                          &kp Y   &kp U        &kp I             &kp O         &kp P                  &kp BSLH
-&kp TAB    &hml LEFT_SHIFT A  &hml LCTRL S  &hml LEFT_ALT D  &hml LCMD F  &kp G                          &kp H   &hmr RCMD J  &hmr RIGHT_ALT K  &hmr RCTRL L  &hmr RIGHT_SHIFT SEMI  &kp SQT
-&kp LSHFT  &kp Z              &kp X         &kp C            &kp V        &kp B   &kp LBKT    &kp RBKT   &kp N   &kp M        &kp COMMA         &kp DOT       &kp FSLH               &kp RSHFT
-                              &kp LGUI      &kp LALT         &kp TAB      &mo 2   &kp BSPC    &kp SPACE  &mo 3   &kp ENTER    &kp RALT          &kp RGUI
+&kp PIPE           &kp EXCL                        &kp AT_SIGN                  &kp HASH                      &kp DLLR                 &kp PRCNT                                  &kp CARET           &kp AMPS                   &kp STAR                         &kp LPAR                   &kp RPAR                          &kp MINUS
+&kp FSLH           &kp Q                           &kp W                        &kp E                         &kp R                    &kp T                                      &kp Y               &kp U                      &kp I                            &kp O                      &kp P                             &kp BSLH
+&kp DOUBLE_QUOTES  &hml LEFT_SHIFT A               &hml LCTRL S                 &hml LEFT_ALT D               &hml LCMD F              &kp G                                      &kp H               &hmr RCMD J                &hmr RIGHT_ALT K                 &hmr RCTRL L               &hmr RIGHT_SHIFT SEMI             &kp SQT
+&kp GRAVE          &kp Z                           &kp X                        &kp C                         &kp V                    &kp B               &kp PLUS    &kp MINUS  &kp N               &kp M                      &kp COMMA                         &kp DOT                           &kp COMMA                         &kp DOT
+                                                   &kp LEFT_BRACE               &kp RIGHT_BRACE               &kp TAB                  &mo 2               &kp BSPC    &kp SPACE  &mo 3               &kp ENTER                  &kp LEFT_BRACKET                  &kp RIGHT_BRACKET
             >;
 
             display-name = "Base";
