@@ -82,16 +82,19 @@
         };
 
         /* base en/ru: () на 9–10 */
+
         br_p_lpar_lb {
             bindings = <&kp LBKT>;
             key-positions = <8 9>;
             layers = <0 1>;
         };
+
         br_p_lpar_rb {
             bindings = <&kp RBKT>;
             key-positions = <9 10>;
             layers = <0 1>;
         };
+
         br_p_lpar_left {
             bindings = <&kp LEFT>;
             key-positions = <10 11>;
@@ -99,16 +102,19 @@
         };
 
         /* base en/ru: <> на 46–47 */
+
         br_a_lt_lb {
             bindings = <&kp LBKT>;
             key-positions = <45 46>;
             layers = <0 1>;
         };
+
         br_a_lt_rb {
             bindings = <&kp RBKT>;
             key-positions = <46 47>;
             layers = <0 1>;
         };
+
         br_a_lt_left {
             bindings = <&kp LEFT>;
             key-positions = <47 48>;
@@ -116,16 +122,19 @@
         };
 
         /* base en/ru: {} на 50–51 */
+
         br_c_lbr_lb {
             bindings = <&kp LBKT>;
             key-positions = <49 50>;
             layers = <0 1>;
         };
+
         br_c_lbr_rb {
             bindings = <&kp RBKT>;
             key-positions = <50 51>;
             layers = <0 1>;
         };
+
         br_c_lbr_left {
             bindings = <&kp LEFT>;
             key-positions = <51 52>;
@@ -133,16 +142,19 @@
         };
 
         /* base en/ru: [] на 58–59 */
+
         br_s_lb_lb {
             bindings = <&kp LBKT>;
             key-positions = <57 58>;
             layers = <0 1>;
         };
+
         br_s_lb_rb {
             bindings = <&kp RBKT>;
             key-positions = <58 59>;
             layers = <0 1>;
         };
+
         br_s_lb_left {
             bindings = <&kp LEFT>;
             key-positions = <57 59>;
@@ -150,16 +162,19 @@
         };
 
         /* sym_en / sym_ru: <> на 14–16 */
+
         sy_a_lt_lb {
             bindings = <&kp LBKT>;
             key-positions = <13 14>;
             layers = <3 4>;
         };
+
         sy_a_lt_rb {
             bindings = <&kp RBKT>;
             key-positions = <14 15>;
             layers = <3 4>;
         };
+
         sy_a_lt_left {
             bindings = <&kp LEFT>;
             key-positions = <15 16>;
@@ -167,16 +182,19 @@
         };
 
         /* sym: [] на 19–21 */
+
         sy_s_lb_lb {
             bindings = <&kp LBKT>;
             key-positions = <18 19>;
             layers = <3 4>;
         };
+
         sy_s_lb_rb {
             bindings = <&kp RBKT>;
             key-positions = <19 20>;
             layers = <3 4>;
         };
+
         sy_s_lb_left {
             bindings = <&kp LEFT>;
             key-positions = <20 21>;
@@ -184,16 +202,19 @@
         };
 
         /* sym: () на 26–28 */
+
         sy_p_lpar_lb {
             bindings = <&kp LBKT>;
             key-positions = <25 26>;
             layers = <3 4>;
         };
+
         sy_p_lpar_rb {
             bindings = <&kp RBKT>;
             key-positions = <26 27>;
             layers = <3 4>;
         };
+
         sy_p_lpar_left {
             bindings = <&kp LEFT>;
             key-positions = <27 28>;
@@ -201,16 +222,19 @@
         };
 
         /* sym: {} на 31–33 */
+
         sy_c_lbr_lb {
             bindings = <&kp LBKT>;
             key-positions = <30 31>;
             layers = <3 4>;
         };
+
         sy_c_lbr_rb {
             bindings = <&kp RBKT>;
             key-positions = <31 32>;
             layers = <3 4>;
         };
+
         sy_c_lbr_left {
             bindings = <&kp LEFT>;
             key-positions = <32 33>;
@@ -297,11 +321,11 @@
 
             display-name = "Base";
             sensor-bindings =
+                <&inc_dec_kp N1 N1>,
                 <&enc_vol>,
+                <&inc_dec_kp NUMBER_2 NUMBER_2>,
                 <&enc_vol>,
-                <&enc_vol>,
-                <&enc_vol>,
-                <&enc_vol>,
+                <&inc_dec_kp NUMBER_3 NUMBER_3>,
                 <&enc_vol>;
         };
 
