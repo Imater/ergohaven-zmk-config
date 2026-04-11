@@ -145,11 +145,11 @@
         ru {
             display-name = "Ru";
             bindings = <
-&kp PIPE           &kp EXCL                        &kp AT_SIGN                  &kp HASH                      &kp DLLR                 &kp PRCNT                                  &kp CARET           &kp AMPS                   &kp RU_ASTERISK                &kp LPAR                   &kp RPAR                          &kp MINUS
+&en PIPE           &kp EXCL                        &en AT                       &en HASH                      &en DLLR                 &kp PRCNT                                  &en CARET           &en AMPS                   &kp RU_ASTERISK                &kp LPAR                   &kp RPAR                          &kp MINUS
 &kp FSLH           &kp RU_CYRILLIC_SHORT_I         &kp RU_CYRILLIC_TSE          &kp RU_CYRILLIC_U             &kp RU_CYRILLIC_KA       &kp RU_CYRILLIC_IE                         &kp RU_CYRILLIC_EN  &kp RU_CYRILLIC_GHE        &kp RU_CYRILLIC_SHA            &kp RU_CYRILLIC_SHCHA      &kp RU_CYRILLIC_ZE                &kp BSLH
 &kp DOUBLE_QUOTES  &hml LEFT_SHIFT RU_CYRILLIC_EF  &hml LCTRL RU_CYRILLIC_YERU  &hml LEFT_ALT RU_CYRILLIC_VE  &hml LCMD RU_CYRILLIC_A  &kp RU_CYRILLIC_PE                         &kp RU_CYRILLIC_ER  &hmr RCMD RU_CYRILLIC_O    &hmr RIGHT_ALT RU_CYRILLIC_EL  &hmr RCTRL RU_CYRILLIC_DE  &hmr RIGHT_SHIFT RU_CYRILLIC_ZHE  &kp RU_CYRILLIC_E
-&kp GRAVE          &kp RU_CYRILLIC_YA              &kp RU_CYRILLIC_CHE          &kp RU_CYRILLIC_ES            &kp RU_CYRILLIC_EM       &kp RU_CYRILLIC_I   &kp PLUS    &kp MINUS  &kp RU_CYRILLIC_TE  &kp RU_CYRILLIC_SOFT_SIGN  &kp RU_CYRILLIC_BE             &kp RU_CYRILLIC_YU         &kp COMMA                         &kp DOT
-                                                   &kp LEFT_BRACE               &kp RIGHT_BRACE               &kp TAB                  &mo 2               &kp BSPC    &kp SPACE  &mo 4               &kp ENTER                  &kp LEFT_BRACKET               &kp RIGHT_BRACKET
+&en GRAVE          &kp RU_CYRILLIC_YA              &kp RU_CYRILLIC_CHE          &kp RU_CYRILLIC_ES            &kp RU_CYRILLIC_EM       &kp RU_CYRILLIC_I   &kp PLUS    &kp MINUS  &kp RU_CYRILLIC_TE  &kp RU_CYRILLIC_SOFT_SIGN  &kp RU_CYRILLIC_BE             &kp RU_CYRILLIC_YU         &kp COMMA                         &kp DOT
+                                                   &kp LEFT_BRACE               &kp RIGHT_BRACE               &kp TAB                  &mo 2               &kp BSPC    &kp SPACE  &mo 4               &kp ENTER                  &en LBRC                       &en RBRC
             >;
 
             sensor-bindings =
