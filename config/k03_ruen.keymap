@@ -48,10 +48,12 @@
         };
 
         /* tap: переключение раскладки (макросы layer_ru / layer_en), hold: momentary слой */
+
         red_mo_ru: red_mo_ru {
             compatible = "zmk,behavior-hold-tap";
             label = "RED_MO_RU";
             bindings = <&mo>, <&layer_ru>;
+
             #binding-cells = <2>;
             tapping-term-ms = <200>;
             quick-tap-ms = <200>;
@@ -62,6 +64,7 @@
             compatible = "zmk,behavior-hold-tap";
             label = "RED_MO_EN";
             bindings = <&mo>, <&layer_en>;
+
             #binding-cells = <2>;
             tapping-term-ms = <200>;
             quick-tap-ms = <200>;
@@ -333,21 +336,21 @@
 
         en {
             bindings = <
-&kp PIPE           &kp EXCL           &kp AT_SIGN     &kp HASH         &kp DLLR     &kp PRCNT                         &kp CARET  &kp AMPS     &kp STAR          &kp LPAR           &kp RPAR               &kp MINUS
-&kp FSLH           &kp Q              &kp W           &kp E            &kp R        &kp T                             &kp Y      &kp U        &kp I             &kp O              &kp P                  &kp BSLH
-&kp DOUBLE_QUOTES  &hml LEFT_SHIFT A  &hml LCTRL S    &hml LEFT_ALT D  &hml LCMD F  &kp G                             &kp H      &hmr RCMD J  &hmr RIGHT_ALT K  &hmr RCTRL L       &hmr RIGHT_SHIFT SEMI  &kp SQT
-&kp GRAVE          &kp Z              &kp X           &kp C            &kp V        &kp B      &kp PLUS    &kp MINUS  &kp N      &kp M        &kp LESS_THAN     &kp GREATER_THAN   &kp COMMA              &kp DOT
+&kp PIPE           &kp EXCL           &kp AT_SIGN     &kp HASH         &kp DLLR     &kp PRCNT                              &kp CARET       &kp AMPS     &kp STAR          &kp LPAR           &kp RPAR               &kp MINUS
+&kp FSLH           &kp Q              &kp W           &kp E            &kp R        &kp T                                  &kp Y           &kp U        &kp I             &kp O              &kp P                  &kp BSLH
+&kp DOUBLE_QUOTES  &hml LEFT_SHIFT A  &hml LCTRL S    &hml LEFT_ALT D  &hml LCMD F  &kp G                                  &kp H           &hmr RCMD J  &hmr RIGHT_ALT K  &hmr RCTRL L       &hmr RIGHT_SHIFT SEMI  &kp SQT
+&kp GRAVE          &kp Z              &kp X           &kp C            &kp V        &kp B           &kp PLUS    &kp ESC    &kp N           &kp M        &kp LESS_THAN     &kp GREATER_THAN   &kp COMMA              &kp DOT
                                       &kp LEFT_BRACE  &kp RIGHT_BRACE  &kp TAB      &red_mo_ru 2 0  &kp BSPC    &kp SPACE  &red_mo_en 3 0  &kp ENTER    &kp LEFT_BRACKET  &kp RIGHT_BRACKET
             >;
 
             display-name = "Base";
             sensor-bindings =
-                <&inc_dec_kp N1 N1>,
                 <&enc_vol>,
-                <&inc_dec_kp NUMBER_2 NUMBER_2>,
                 <&enc_vol>,
-                <&inc_dec_kp NUMBER_3 NUMBER_3>,
-                <&enc_vol>;
+                <&inc_dec_kp K_SCROLL_DOWN K_SCROLL_UP>,
+                <&inc_dec_kp K_SCROLL_DOWN K_SCROLL_UP>,
+                <&inc_dec_kp LEFT RIGHT>,
+                <&inc_dec_kp DOWN_ARROW UP_ARROW>;
         };
 
         ru {
@@ -356,7 +359,7 @@
 &en PIPE           &kp EXCL                        &en AT                       &en HASH                      &en DLLR                 &kp PRCNT                                  &en CARET           &en AMPS                   &kp RU_ASTERISK                &kp LPAR                   &kp RPAR                          &kp MINUS
 &kp FSLH           &kp RU_CYRILLIC_SHORT_I         &kp RU_CYRILLIC_TSE          &kp RU_CYRILLIC_U             &kp RU_CYRILLIC_KA       &kp RU_CYRILLIC_IE                         &kp RU_CYRILLIC_EN  &kp RU_CYRILLIC_GHE        &kp RU_CYRILLIC_SHA            &kp RU_CYRILLIC_SHCHA      &kp RU_CYRILLIC_ZE                &kp BSLH
 &kp DOUBLE_QUOTES  &hml LEFT_SHIFT RU_CYRILLIC_EF  &hml LCTRL RU_CYRILLIC_YERU  &hml LEFT_ALT RU_CYRILLIC_VE  &hml LCMD RU_CYRILLIC_A  &kp RU_CYRILLIC_PE                         &kp RU_CYRILLIC_ER  &hmr RCMD RU_CYRILLIC_O    &hmr RIGHT_ALT RU_CYRILLIC_EL  &hmr RCTRL RU_CYRILLIC_DE  &hmr RIGHT_SHIFT RU_CYRILLIC_ZHE  &kp RU_CYRILLIC_E
-&en GRAVE          &kp RU_CYRILLIC_YA              &kp RU_CYRILLIC_CHE          &kp RU_CYRILLIC_ES            &kp RU_CYRILLIC_EM       &kp RU_CYRILLIC_I   &kp PLUS    &kp MINUS  &kp RU_CYRILLIC_TE  &kp RU_CYRILLIC_SOFT_SIGN  &kp RU_CYRILLIC_BE             &kp RU_CYRILLIC_YU         &kp COMMA                         &kp DOT
+&en GRAVE          &kp RU_CYRILLIC_YA              &kp RU_CYRILLIC_CHE          &kp RU_CYRILLIC_ES            &kp RU_CYRILLIC_EM       &kp RU_CYRILLIC_I   &kp PLUS    &kp ESC    &kp RU_CYRILLIC_TE  &kp RU_CYRILLIC_SOFT_SIGN  &kp RU_CYRILLIC_BE             &kp RU_CYRILLIC_YU         &kp COMMA                         &kp DOT
                                                    &kp LEFT_BRACE               &kp RIGHT_BRACE               &kp TAB                  &red_mo_ru 2 0      &kp BSPC    &kp SPACE  &red_mo_en 4 0      &kp ENTER                  &en LBRC                       &en RBRC
             >;
 
