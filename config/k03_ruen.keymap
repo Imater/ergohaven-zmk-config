@@ -3,6 +3,7 @@
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/outputs.h>
+#include <dt-bindings/zmk/pointing.h>
 
 &mt {
     quick-tap-ms = <200>;
@@ -69,6 +70,13 @@
             tapping-term-ms = <200>;
             quick-tap-ms = <200>;
             hold-while-undecided;
+        };
+
+        mouse_val: mouse_val {
+            compatible = "zmk,behavior-sensor-rotate";
+            label = "MOUSE_VAL";
+            #sensor-binding-cells = <0>;
+            bindings = <&msc SCRL_UP>, <&msc SCRL_DOWN>;
         };
     };
 
@@ -347,9 +355,9 @@
             sensor-bindings =
                 <&enc_vol>,
                 <&enc_vol>,
-                <&inc_dec_kp K_SCROLL_DOWN K_SCROLL_UP>,
-                <&inc_dec_kp K_SCROLL_DOWN K_SCROLL_UP>,
-                <&inc_dec_kp LEFT RIGHT>,
+                <&mouse_val>,
+                <&mouse_val>,
+                <&inc_dec_kp RIGHT_ARROW LEFT>,
                 <&inc_dec_kp DOWN_ARROW UP_ARROW>;
         };
 
@@ -362,14 +370,6 @@
 &en GRAVE          &kp RU_CYRILLIC_YA              &kp RU_CYRILLIC_CHE          &kp RU_CYRILLIC_ES            &kp RU_CYRILLIC_EM       &kp RU_CYRILLIC_I   &kp PLUS    &kp ESC    &kp RU_CYRILLIC_TE  &kp RU_CYRILLIC_SOFT_SIGN  &kp RU_CYRILLIC_BE             &kp RU_CYRILLIC_YU         &kp COMMA                         &kp DOT
                                                    &kp LEFT_BRACE               &kp RIGHT_BRACE               &kp TAB                  &red_mo_ru 2 0      &kp BSPC    &kp SPACE  &red_mo_en 4 0      &kp ENTER                  &en LBRC                       &en RBRC
             >;
-
-            sensor-bindings =
-                <&enc_vol>,
-                <&enc_vol>,
-                <&enc_vol>,
-                <&enc_vol>,
-                <&enc_vol>,
-                <&enc_vol>;
         };
 
         nav {
